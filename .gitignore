@@ -1,9 +1,62 @@
-.claude/settings.local.json
-node_modules/
-package.json
-package-lock.json
-tuning/screenshots/
-tuning/results/*.json
-tuning/results/climate/
-tuning/climate/data/
-tuning/climate/maps/
+```
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.unityproj
+*.user
+*.sln
+*.csproj
+*.pidb
+*.pdb
+*.meta
+*.prefab.meta
+*.unity.meta
+*.asset.meta
+*.shader.meta
+*.mat.meta
+*.anim.meta
+*.controller.meta
+*.fbx.meta
+*.png.meta
+*.jpg.meta
+*.jpeg.meta
+*.gif.meta
+*.bmp.meta
+
+# Build results
+[Bb]uild/
+[Bb]uilds/
+**/[Bb]uild/
+sLc/
+**/sLc/
+
+# Unity Package Manager
+Packages/manifest.json.meta
+Packages/packages-lock.json
+
+# Visual Studio cache/options directory
+.vs/
+*.userprefs
+
+# JetBrains Rider
+.idea/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Environment variable overrides
+.env
+.env.local
+.env.*
+!.env.example
+```
